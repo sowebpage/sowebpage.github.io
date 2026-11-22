@@ -10,4 +10,4 @@ I also like to (attempt to) cook, play + watch basketball, and <a class="clickab
 
 <!-- The easiest way to contact me is through email at <a class="clickable" href="mailto:sanchezner.orange@gmail.com">sanchezner.orange@gmail.com</a>. -->
 
-Feel free to check out my resume here: <a class="clickable" href="{{ '/assets/files/resume.pdf' | relative_url }}" target="_blank" rel="noopener">resume</a>.
+Feel free to check out my <a class="clickable" href="{{ '/assets/files/resume.pdf' | relative_url }}" target="_blank" rel="noopener">resume</a> and connect with me on <a class="clickable" href="https://linkedin.com/in/sanchezner" target="_blank" rel="noopener">LinkedIn</a>.

@@ -3,6 +3,12 @@ layout: page
 title: Projects
 permalink: /projects/
 ---
+<div class="posts-list-item">
+  <span class="posts-list-item-name float-left">
+    <a class="clickable" href="https://github.com/sanchezner/curdes" target="_blank" rel="noopener">cuRDES</a>
+  </span>
+  <span class="posts-list-item-date float-right">GPU-accelerated 3d rocket descent training</span>
+</div>
 
 <div class="posts-list-item">
   <span class="posts-list-item-name float-left">
@@ -13,7 +19,7 @@ permalink: /projects/
 
 <div class="posts-list-item">
   <span class="posts-list-item-name float-left">
-    <a class="clickable" href="https://github.com/sanchezner/inference-engine" target="_blank" rel="noopener">minimal inference engine</a>
+    <a class="clickable" href="https://github.com/sanchezner/inference-engine" target="_blank" rel="noopener">inference engine</a>
   </span>
   <span class="posts-list-item-date float-right">LLM inference engine from scratch</span>
 </div>
